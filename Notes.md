@@ -231,3 +231,40 @@ Thus, operations like number[i][j] isn't possible here. i,j just becomes loop co
 Jagged Array
 
     int[][] number = new char[2, 3];
+
+- In order to get the dimensions of multidimesnional array (not jagged), we store the dimensions in a seperate varaiable using `GetLength(0)`, where the number inside the brackets is the dimension **0, 1, 2 etc.** index wise
+
+- In case we are using var or initializing the array there itself, we can use the following syntax:
+
+        var matrix = new int[,]
+        {
+            {1, 2, 3, 4},
+            {5, 6, 7, 8},
+        };
+
+### `foreach` loop
+It is primrily used to repeat code for specific elements inside a collection. Eg:
+
+    var words = new[] { "one", "two", "theree", "four", "five" };
+    foreach (var word in words)
+    {
+        Console.WriteLine(word);
+    }
+
+### Lists
+A list is a collection of items of given type whose size isn't fixed.
+Syntax:
+
+    List<string> words = new List<string>();
+
+The default size is zero for a newly initilized list.
+
+- `.Add("element")`: Adds an element to an existing list.
+
+## Some other important points
+
+### `out` keyword
+- Used to pass a variable by reference and return multiple answers from the function
+
+### `TryParse()`
+It is a `bool` function that is used to check if a value can be parsed into a specific type or not. It also has a parameter that returns the actual result, eg the parsed int or float value. The default is **0**.
