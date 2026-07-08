@@ -1,0 +1,14 @@
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\bin\Debug\net8.0\Calculator.exe
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\bin\Debug\net8.0\Calculator.deps.json
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\bin\Debug\net8.0\Calculator.runtimeconfig.json
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\bin\Debug\net8.0\Calculator.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\bin\Debug\net8.0\Calculator.pdb
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfoInputs.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfo.cs
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.csproj.CoreCompileInputs.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\refint\Calculator.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.pdb
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\Calculator.genruntimeconfig.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\TodoList\Calculator\obj\Debug\net8.0\ref\Calculator.dll

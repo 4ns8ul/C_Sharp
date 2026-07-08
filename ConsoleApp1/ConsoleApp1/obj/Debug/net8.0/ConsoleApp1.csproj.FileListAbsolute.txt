@@ -1,0 +1,15 @@
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.sourcelink.json
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+D:\MPOnline_Internship_2.0\C_NET\My_projects\Dice Roll\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
